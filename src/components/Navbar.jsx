@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X, Github, Linkedin, Mail } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { Link, useLocation } from 'react-router-dom';
 
 const Navbar = () => {
@@ -46,14 +46,6 @@ const Navbar = () => {
               {link.name}
             </a>
           ))}
-          <div className="flex items-center space-x-4 ml-4">
-            <a href="https://github.com/aanya34061" target="_blank" rel="noreferrer">
-              <Github size={20} className="text-gray-300 hover:text-primary transition-colors" />
-            </a>
-            <a href="https://linkedin.com/in/aanya-jain-97917b24b/" target="_blank" rel="noreferrer">
-              <Linkedin size={20} className="text-gray-300 hover:text-primary transition-colors" />
-            </a>
-          </div>
         </div>
 
         {/* Mobile Toggle */}
@@ -85,14 +77,6 @@ const Navbar = () => {
                   {link.name}
                 </a>
               ))}
-              <div className="flex space-x-6 pt-4">
-                <a href="https://github.com/aanya34061" target="_blank" rel="noreferrer">
-                  <Github size={24} className="text-gray-300" />
-                </a>
-                <a href="https://linkedin.com/in/aanya-jain-97917b24b/" target="_blank" rel="noreferrer">
-                  <Linkedin size={24} className="text-gray-300" />
-                </a>
-              </div>
             </div>
           </motion.div>
         )}

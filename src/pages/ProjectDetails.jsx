@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowLeft, Github, ExternalLink, CheckCircle2 } from 'lucide-react';
+import { ArrowLeft, CheckCircle2 } from 'lucide-react';
 import { projects } from '../data/projects';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
@@ -47,7 +47,7 @@ const ProjectDetails = () => {
               <ArrowLeft size={20} className="group-hover:-translate-x-1 transition-transform" /> Back
             </button>
             
-            <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-12">
+            <div className="mb-12">
               <div>
                 <span className="text-primary font-bold tracking-widest uppercase text-sm mb-4 block">
                   {project.category}
@@ -55,25 +55,6 @@ const ProjectDetails = () => {
                 <h1 className="text-4xl md:text-6xl font-bold tracking-tighter">
                   {project.title}
                 </h1>
-              </div>
-              
-              <div className="flex gap-4">
-                <motion.a
-                  href={project.github}
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
-                  className="px-6 py-3 glass rounded-xl flex items-center gap-2 font-bold text-sm"
-                >
-                  <Github size={18} /> GitHub
-                </motion.a>
-                <motion.a
-                  href={project.live}
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
-                  className="px-6 py-3 bg-gradient-to-r from-primary to-secondary rounded-xl flex items-center gap-2 font-bold text-sm"
-                >
-                  <ExternalLink size={18} /> Live Demo
-                </motion.a>
               </div>
             </div>
           </motion.div>

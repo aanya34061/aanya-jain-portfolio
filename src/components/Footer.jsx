@@ -1,5 +1,5 @@
 import React from 'react';
-import { Github, Linkedin, Mail, ArrowUp } from 'lucide-react';
+import { Mail, ArrowUp } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const Footer = () => {
@@ -20,12 +20,6 @@ const Footer = () => {
 
           <div className="flex flex-col items-center md:items-end gap-6">
             <div className="flex gap-6">
-              <a href="https://github.com/aanya34061" target="_blank" rel="noreferrer" className="p-3 bg-white/5 rounded-xl hover:bg-primary/20 transition-colors">
-                <Github size={20} />
-              </a>
-              <a href="https://linkedin.com/in/aanya-jain-97917b24b/" target="_blank" rel="noreferrer" className="p-3 bg-white/5 rounded-xl hover:bg-primary/20 transition-colors">
-                <Linkedin size={20} />
-              </a>
               <a href="mailto:aanya040904@gmail.com" className="p-3 bg-white/5 rounded-xl hover:bg-primary/20 transition-colors">
                 <Mail size={20} />
               </a>
